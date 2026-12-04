@@ -1,0 +1,4 @@
+# Netlify 預覽／部署：網站檔案在 docs/，以它作為網站最外層
+# （GitHub Pages 也是從 docs/ 發佈，兩邊網址一致：muzili.com.tw/about）
+[build]
+  publish = "docs"
